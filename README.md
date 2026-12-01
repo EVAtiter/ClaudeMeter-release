@@ -37,7 +37,8 @@ brew trust --cask evatiter/tap/claude-meter
   If you have set up extra usage credit, it still shows the limits, and shows the credit only while a limit is used up and the credit is being spent
 - **Colors** — The badge turns yellow at 75% and red at 90%
 - **Click** — Opens the detail card. Click outside the card to close it
-- **Right-click** (or the gear at the top right of the card) — Refresh now (今すぐ更新) / Retry Keychain access (Keychain の許可をやり直す) / Open at login (Mac ログイン時に自動起動) / About (バージョン情報) / Quit (終了)
+- **Right-click** (or Control-click) — About Claude Meter (Claude Meter について) / Open at login (ログイン時に起動) / Quit Claude Meter (Claude Meter を終了)
+- **The gear at the top right of the card** — Refresh now (今すぐ更新) / Retry Keychain access (Keychain の許可をやり直す)
 
 When the Claude desktop app is not running, the menu bar shows only the icon, without numbers.
 
