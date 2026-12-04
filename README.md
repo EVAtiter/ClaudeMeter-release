@@ -36,7 +36,7 @@ brew trust --cask evatiter/tap/claude-meter
   On Pro / Max, shows the 5-hour limit (for example, `✳ 5h 8%`). When the weekly limit is higher and at 75% or more, shows the weekly limit instead (`✳ 週 88%`, "週" means weekly).
   If you have set up extra usage credit, it still shows the limits, and shows the credit only while a limit is used up and the credit is being spent
 - **Colors** — The badge turns yellow at 75% and red at 90%
-- **Click** — Opens the detail card. Click outside the card to close it
+- **Click** — Opens the detail card. Click outside the card to close it. The first time you open it after launch, a note shows how to quit Claude Meter (check "Don't show this message again" (今後このメッセージを表示しない) and click OK to stop showing it)
 - **Right-click** (or Control-click) — About Claude Meter (Claude Meter について) / Open at login (ログイン時に起動) / Quit Claude Meter (Claude Meter を終了)
 - **The gear at the top right of the card** — Refresh now (今すぐ更新) / Retry Keychain access (Keychain の許可をやり直す)
 
